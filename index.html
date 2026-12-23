@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<meta name="description" content="Jawab beberapa pertanyaan dan temukan karakter Marvel yang paling mirip dengan kepribadian lo.">
+<title>Kalo Lo Jadi Karakter Marvel, Lo Jadi Siapa? | Tio App</title>
+<meta property="og:title" content="Kalo lo jadi karakter Marvel, lo jadi siapa?">
+<meta property="og:description" content="Temukan karakter Marvel yang paling mirip dengan kepribadian lo.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="page">
+<header class="header">
+<a class="wordmark" href="#home" id="homeLink" aria-label="Tio App — halaman awal">TIO<span>.</span>APP</a>
+<button class="support" id="supportTop"><span class="coffee">☕</span> Support</button>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="footer"><span>TIO APP © <span id="year">2026</span></span><span>Unofficial fan project · Untuk hiburan</span></footer>
+</div>
+<dialog class="donation" id="donation">
+<form method="dialog"><button class="modal-close" aria-label="Tutup" value="close">×</button></form>
+<p class="donation-joke">karakter Marvel di website ini banyak banget, tapi ga ada satupun yg mau bayarin tagihan gue bjir 😭</p>
+<p class="donation-copy">kalo lo terhibur sama tesnya, boleh banget traktir kreatornya kopi.</p>
+<button class="donate-primary" id="donate">☕ Traktir kopi</button>
+<form method="dialog"><button class="later" value="later">Mungkin nanti</button></form>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>
