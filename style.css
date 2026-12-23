@@ -34,3 +34,19 @@
 .hero h1.title em{letter-spacing:-.055em;margin:.10em 0}
 .hero .primary{width:auto;min-width:220px}
 @media(max-width:700px){.hero h1.title{font-size:clamp(30px,8vw,56px);margin-bottom:19px}.hero .primary{width:100%}}
+
+/* Optional player name and a single illustrated-share action. */
+.start-form{display:flex;flex-direction:column;align-items:flex-start;width:min(100%,475px);gap:9px;margin:0}
+.start-form label{font-size:15px;font-weight:650;color:#e7e8eb}
+.start-form label span{font-size:12px;font-weight:400;color:#a4a8b4;margin-left:4px}
+.start-form input{width:100%;min-height:51px;background:#191b22;color:#f5f5f6;border:1px solid #3e414c;border-radius:8px;padding:12px 15px;font:inherit;font-size:16px;outline:none}
+.start-form input:focus{border-color:#ff6972;box-shadow:0 0 0 3px #ed41432c}
+.start-form input::placeholder{color:#8f94a1}
+.name-hint{font-size:12px;color:#a5a9b3;margin:0 0 6px;line-height:1.4}
+.start-form .primary{margin-top:3px}
+.share-tools{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap}
+.text-action{color:#dedfe5;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;padding:8px 6px;font-size:13px;font-weight:600;cursor:pointer}
+.text-action:hover{color:#fff}
+.manual-caption{width:100%;max-width:100%;resize:vertical;padding:10px 12px;border:1px solid #454853;border-radius:7px;background:#181a20;color:#fff;font:inherit;font-size:13px}
+.clipboard-helper{position:fixed;inset:0 auto auto 0;opacity:0;pointer-events:none}
+@media(max-width:700px){.start-form{width:100%}.start-form .primary{width:100%}.hero-note{margin-top:16px}}
